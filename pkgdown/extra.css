@@ -1,0 +1,7 @@
+/* Shrink the hex logo on phones so that text flows to its left */
+@media (max-width: 575.98px) {
+  .template-home .page-header h1 img {
+    width: 40%;
+    max-width: 160px;
+  }
+}
