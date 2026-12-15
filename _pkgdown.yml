@@ -6,6 +6,10 @@ url: https://kjhealy.github.io/nycdogs
 
 template:
   bootstrap: 5
+  opengraph:
+    image:
+      src: man/figures/nycdogs.png
+      alt: "nycdogs hex logo: a black-and-white photograph of a small dressed-up dog beside a large dog and a person's boots on a sidewalk."
   bslib:
     base_font: {google: "IBM Plex Sans"}
     heading_font: {google: "IBM Plex Sans"}
